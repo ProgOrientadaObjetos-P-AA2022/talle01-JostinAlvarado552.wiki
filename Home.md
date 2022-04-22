@@ -1,2 +1,2 @@
-##Jostin Alvarado - Consulta
+## Jostin Alvarado - Consulta
 ![](https://github.com/ProgOrientadaObjetos-P-AA2022/talle01-JostinAlvarado552/blob/main/0001.jpg?raw=true)
